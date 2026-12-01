@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@duckdb/duckdb-wasm": "1.32.0",
-    "@duckdb/node-api": "1.5.5-r.4",
+    "@duckdb/node-api": "1.5.5-r.5",
     "@playwright/test": "1.62.1",
     "@tailwindcss/vite": "4.3.3",
     "@testing-library/dom": "10.4.1",
